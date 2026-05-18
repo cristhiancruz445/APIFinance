@@ -1,0 +1,6 @@
+@APIFinance_HostAddress = http://localhost:5274
+
+GET {{APIFinance_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
